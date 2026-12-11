@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DCalendar 개인정보 처리방침 / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #555555;
+      --card: #f5f5f7;
+      --border: #e0e0e5;
+      --accent: #0a84ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f2f2f7;
+        --muted: #a1a1aa;
+        --card: #151517;
+        --border: #2c2c2e;
+        --accent: #4da3ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 780px; margin: 0 auto; }
+    header { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 4px 0; }
+    a { color: var(--accent); }
+    .lang-nav { margin-top: 12px; display: flex; gap: 12px; }
+    .lang-nav a { text-decoration: none; font-weight: 600; }
+    .note {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--card); }
+    hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>DCalendar 개인정보 처리방침 / Privacy Policy</h1>
+      <p class="meta">적용 앱(App): DCalendar (<code>dev.dcalendar</code>) · 시행일(Effective Date): 2026-12-11</p>
+      <p class="meta">개발자(Developer): Y.M. Park · 문의처(Contact): <a href="mailto:park.yong.m@gmail.com">park.yong.m@gmail.com</a></p>
+      <nav class="lang-nav">
+        <a href="#ko">한국어</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <section id="ko">
+      <div class="note">
+        <strong>핵심 요약</strong>: DCalendar는 어떠한 개인정보나 일정 데이터도 개발자 또는 제3자 서버로 수집·전송하지 않습니다. 인터넷 권한(<code>INTERNET</code>)을 요청하지 않으며, 광고·분석·추적 SDK를 포함하지 않습니다.
+      </div>
+
+      <h2>1. 접근하는 데이터 및 사용 권한</h2>
+      <p>앱은 캘린더 기능을 제공하기 위해 사용자의 명시적인 동의하에 아래 Android 권한을 기기 내부에서만 사용합니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>권한</th>
+            <th>사용 목적</th>
+            <th>외부 전송</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>캘린더 읽기<br /><code>READ_CALENDAR</code></td>
+            <td>기기의 Android Calendar Provider에서 캘린더 목록, 일정, 공휴일 정보를 읽어 화면·위젯·알림에 표시</td>
+            <td>없음 (기기 내 처리)</td>
+          </tr>
+          <tr>
+            <td>캘린더 쓰기<br /><code>WRITE_CALENDAR</code></td>
+            <td>사용자가 앱에서 직접 생성·수정·삭제한 일정을 기기의 Android Calendar Provider에 반영</td>
+            <td>없음 (기기 내 처리)</td>
+          </tr>
+          <tr>
+            <td>알림<br /><code>POST_NOTIFICATIONS</code></td>
+            <td>일정 리마인더 시각에 로컬 알림 표시</td>
+            <td>없음 (기기 내 처리)</td>
+          </tr>
+          <tr>
+            <td>부팅 완료 수신<br /><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>기기 재부팅 후 홈 화면 위젯과 날짜 런처 아이콘의 자동 갱신 재등록</td>
+            <td>없음 (기기 내 처리)</td>
+          </tr>
+          <tr>
+            <td>절전 중 작업 유지<br /><code>WAKE_LOCK</code></td>
+            <td>위젯 갱신 같은 짧은 백그라운드 작업이 끝날 때까지 기기가 잠들지 않게 유지 (Android WorkManager 라이브러리가 자동 추가)</td>
+            <td>없음 (기기 내 처리)</td>
+          </tr>
+          <tr>
+            <td>네트워크 상태 확인<br /><code>ACCESS_NETWORK_STATE</code></td>
+            <td>Android WorkManager 라이브러리가 백그라운드 작업 실행 조건을 판단하려고 자동 추가. 앱은 네트워크를 쓰지 않으며, 인터넷 권한이 없어 데이터를 보내거나 받을 수 없음</td>
+            <td>없음</td>
+          </tr>
+          <tr>
+            <td>포그라운드 서비스<br /><code>FOREGROUND_SERVICE</code></td>
+            <td>Android WorkManager 라이브러리가 오래 걸리는 백그라운드 작업용으로 자동 추가. 앱은 현재 이 기능을 쓰지 않음</td>
+            <td>없음</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. 데이터 저장 및 동기화</h2>
+      <ul>
+        <li><strong>일정 원본</strong>: 앱은 별도의 자체 일정 데이터베이스를 만들지 않으며, Android 시스템의 Calendar Provider를 직접 읽고 씁니다.</li>
+        <li><strong>클라우드 동기화</strong>: Google·Samsung 계정과의 캘린더 동기화는 앱이 아닌 각 계정 제공자의 시스템 동기화 기능과 해당 제공자의 개인정보 처리방침에 따라 처리됩니다.</li>
+        <li><strong>앱 설정</strong>: 표시할 캘린더 선택, 유리 효과 품질, 주 시작 요일, 위젯 배경 불투명도 등 앱 환경설정은 기기 내부 전용 저장소(DataStore)에만 보관되며, 클라우드 백업(<code>allowBackup="false"</code>) 및 기기 간 자동 전송에서 제외됩니다.</li>
+      </ul>
+
+      <h2>3. 제3자 제공 및 위탁</h2>
+      <p>앱은 사용자의 개인정보를 수집하지 않으므로 제3자에게 제공하거나 외부에 처리를 위탁하지 않습니다.</p>
+
+      <h2>4. 데이터 삭제 및 권한 철회</h2>
+      <ul>
+        <li>앱 내부 설정 데이터는 앱을 삭제하면 기기에서 즉시 영구 삭제됩니다.</li>
+        <li>일정 데이터는 기기의 Calendar Provider에 보관되며, 앱 또는 기기 기본 캘린더 앱에서 언제든 삭제할 수 있습니다.</li>
+        <li>권한은 <strong>Android 설정 → 앱 → DCalendar → 권한</strong>에서 언제든 철회할 수 있습니다.</li>
+      </ul>
+
+      <h2>5. 아동의 개인정보 보호</h2>
+      <p>앱은 만 14세 미만(또는 거주 지역 법률상 아동)을 주 대상으로 하지 않으며, 연령과 무관하게 개인정보를 서버로 수집하지 않습니다.</p>
+
+      <h2>6. 방침 변경 및 문의처</h2>
+      <p>법령 또는 앱 기능 변경 시 본 페이지의 시행일과 내용을 갱신하여 안내합니다. 문의 사항은 아래로 연락해 주세요.</p>
+      <ul>
+        <li>개발자: Y.M. Park</li>
+        <li>이메일: <a href="mailto:park.yong.m@gmail.com">park.yong.m@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <section id="en" lang="en">
+      <div class="note">
+        <strong>Summary</strong>: DCalendar does not collect, transmit, store, or share any personal information or calendar data on any developer or third-party server. The app does not request the <code>INTERNET</code> permission and contains no advertising, analytics, or tracking SDKs.
+      </div>
+
+      <h2>1. Data Accessed and Permissions Used</h2>
+      <p>With your explicit consent, the App uses the following Android permissions strictly on your device:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+            <th>External Transfer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Read Calendar<br /><code>READ_CALENDAR</code></td>
+            <td>Reads calendars, events, and holiday calendars from the Android Calendar Provider to display them in the app, widgets, and reminders.</td>
+            <td>None (on-device only)</td>
+          </tr>
+          <tr>
+            <td>Write Calendar<br /><code>WRITE_CALENDAR</code></td>
+            <td>Saves events you create, edit, or delete directly to the Android Calendar Provider.</td>
+            <td>None (on-device only)</td>
+          </tr>
+          <tr>
+            <td>Notifications<br /><code>POST_NOTIFICATIONS</code></td>
+            <td>Displays local event reminder notifications on your device.</td>
+            <td>None (on-device only)</td>
+          </tr>
+          <tr>
+            <td>Run at Startup<br /><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>Re-schedules home screen widget refreshes and daily date-icon updates after a reboot.</td>
+            <td>None (on-device only)</td>
+          </tr>
+          <tr>
+            <td>Prevent Sleep<br /><code>WAKE_LOCK</code></td>
+            <td>Keeps the device awake until short background tasks, such as widget refreshes, finish (added automatically by the Android WorkManager library).</td>
+            <td>None (on-device only)</td>
+          </tr>
+          <tr>
+            <td>View Network State<br /><code>ACCESS_NETWORK_STATE</code></td>
+            <td>Added automatically by the Android WorkManager library to evaluate background task conditions. The App does not use the network and, without the <code>INTERNET</code> permission, cannot send or receive data.</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>Foreground Service<br /><code>FOREGROUND_SERVICE</code></td>
+            <td>Added automatically by the Android WorkManager library for long-running background tasks. The App does not currently use it.</td>
+            <td>None</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. Data Storage and Synchronization</h2>
+      <ul>
+        <li><strong>Calendar Data</strong>: The App does not keep a separate event database. All reads and writes operate directly on the Android system Calendar Provider.</li>
+        <li><strong>Account Sync</strong>: Synchronization with external calendar accounts (such as Google or Samsung) is handled by the Android system and the respective account provider under their privacy policies.</li>
+        <li><strong>App Preferences</strong>: Preferences (selected calendars, glass quality, week start, widget background opacity) are stored only in private on-device storage (DataStore) and excluded from cloud backup (<code>allowBackup="false"</code>) and automatic device transfer.</li>
+      </ul>
+
+      <h2>3. Third-Party Sharing</h2>
+      <p>Because no user data is collected, no data is sold, shared, or disclosed to third parties.</p>
+
+      <h2>4. Data Deletion and Revoking Permissions</h2>
+      <ul>
+        <li>Local app preferences are permanently deleted when you uninstall the App.</li>
+        <li>Calendar events remain in the device's Calendar Provider and can be deleted at any time via the App or your system calendar app.</li>
+        <li>Permissions can be revoked at any time in <strong>Android Settings → Apps → DCalendar → Permissions</strong>.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>The App is not directed at children under 13 (or the applicable age of consent in your jurisdiction) and does not collect personal information from anyone of any age.</p>
+
+      <h2>6. Policy Changes and Contact</h2>
+      <p>Updates to this policy will be posted on this page with an updated effective date. For questions, contact:</p>
+      <ul>
+        <li>Developer: Y.M. Park</li>
+        <li>Email: <a href="mailto:park.yong.m@gmail.com">park.yong.m@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
